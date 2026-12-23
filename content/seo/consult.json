@@ -1,0 +1,40 @@
+{
+  "title": "Book a consultation — Shimul & Shal",
+  "description": "Tell us about your space, scope and budget, choose a day, and send the consultation booking on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/29383010/pexels-photo-29383010.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Book a consultation — Shimul & Shal",
+    "description": "Tell us about your space, scope and budget, choose a day, and send the consultation booking on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Interior design consultation",
+    "provider": {
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Shimul & Shal"
+    },
+    "areaServed": "Bangladesh",
+    "offers": {
+      "@type": "Offer",
+      "price": 2000,
+      "priceCurrency": "BDT"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F1EA\">"
+  ]
+}

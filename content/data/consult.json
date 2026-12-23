@@ -1,0 +1,325 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Shimul & Shal",
+  "link2": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Studio",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Book a consultation",
+  "text3": "90 minutes",
+  "text4": "with a designer for",
+  "text5": ". Five short steps, then you send the booking on WhatsApp.",
+  "text6": "1",
+  "text7": "Space",
+  "text8": "2",
+  "text9": "Scope",
+  "text10": "3",
+  "text11": "Budget",
+  "text12": "4",
+  "text13": "Details",
+  "text14": "5",
+  "text15": "Review",
+  "text16": "We brought back the answers you started earlier.",
+  "text17": "Start again",
+  "text18": "Tell us about the space",
+  "text19": "What kind of space is it?",
+  "text20": "Apartment",
+  "text21": "Duplex",
+  "text22": "Office",
+  "text23": "Shop or showroom",
+  "text24": "Area to design, in sq ft",
+  "text25": "An estimate is fine. We measure on site.",
+  "text26": "Bedrooms",
+  "text27": "What should we design?",
+  "text28": "Scope",
+  "text29": "Package",
+  "text30": "Is it like one of our projects? (optional)",
+  "text31": "No, or not sure",
+  "text32": "Budget and time",
+  "text33": "Total budget, with building work and furniture",
+  "text34": "When do you want to start?",
+  "text35": "Your details",
+  "text36": "Filled in from your last booking.",
+  "text37": "Clear saved details",
+  "text38": "Name",
+  "text39": "Mobile number",
+  "text40": "Area",
+  "text41": "How should we meet?",
+  "text42": "Address for the visit",
+  "text43": "Preferred day",
+  "text44": "We are closed on Fridays. Times are in Dhaka.",
+  "text45": "Preferred time",
+  "text46": "Floor plan (optional)",
+  "text47": "Anything we should know? (optional)",
+  "text48": "Save my name, number and area in this browser for next time.",
+  "text49": "Check and send",
+  "text50": "Consultation fee,",
+  "text51": "Transaction ID (TrxID)",
+  "text52": "I accept the",
+  "link9": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text53": "and the",
+  "link10": {
+    "text": "booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text54": "Back",
+  "text55": "Continue",
+  "text56": "Send on WhatsApp",
+  "text57": "Nothing is charged or published here. Your answers stay in this browser until you send them. Read the",
+  "link11": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text58": "Your brief",
+  "text59": "Consultation,",
+  "text60": ". We take it off the design fee if you go ahead.",
+  "text61": "Have a floor plan? Send it over.",
+  "link12": {
+    "text": "Send your floor plan on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text62": "Consultation",
+  "text63": "Concept and mood board",
+  "text64": "3D visualisation",
+  "text65": "Material selection",
+  "text66": "Execution supervision",
+  "text67": "Handover",
+  "text68": "An interior design studio in Dhanmondi for homes, offices and shops.",
+  "text69": "Studio",
+  "link13": {
+    "text": "Team",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Where we work",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text70": "Work",
+  "link17": {
+    "text": "All projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Oak Kitchen",
+    "href": "/project?id=oak-kitchen",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Tejgaon Loft Office",
+    "href": "/project?id=tejgaon-loft",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Linen Room",
+    "href": "/project?id=linen-room",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text71": "Help",
+  "link21": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text72": "Contact",
+  "link27": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text73": "bKash",
+  "text74": "Nagad",
+  "text75": "Bank",
+  "text76": "Site visits in Dhaka",
+  "text77": "Shimul & Shal",
+  "link28": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Studio",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text78": "Planning a room makeover?"
+}

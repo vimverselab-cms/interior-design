@@ -1,0 +1,286 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Shimul & Shal",
+  "link2": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Studio",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Policies",
+  "text3": "How we handle your details, bookings and money. This is sample text for the theme.",
+  "text4": "Privacy",
+  "text5": "Terms",
+  "text6": "Refunds",
+  "text7": "Booking",
+  "text8": "Privacy",
+  "text9": "The booking form does not send your details to a server. It writes them into a WhatsApp message, and you decide whether to send it.",
+  "text10": "In your browser",
+  "text11": "Unfinished answers are kept in this browser so you can come back to them. Use \"Start again\" on the form to remove them. Your name, number and area are saved only if you tick the box, and \"Clear saved details\" removes them. The last 20 booking references and your theme choice are kept too.",
+  "text12": "Floor plans",
+  "text13": "The file you choose is not uploaded. You attach it yourself in the WhatsApp chat.",
+  "text14": "After you message us",
+  "text15": "We use your details to arrange the meeting and prepare for it. We ask in writing before we photograph your home or show it on this site. You can ask us to delete your details at any time.",
+  "text16": "Terms",
+  "text17": "A booking message is a request. The consultation is confirmed when we reply with the date and time.",
+  "text18": "Design work",
+  "text19": "Design work starts after both sides sign an agreement that lists the rooms, the package, the fee and the payment stages. Prices on this site are samples and can change until then.",
+  "text20": "What the fee leaves out",
+  "text21": "The design fee does not include building work, furniture, permits or VAT unless the agreement says so.",
+  "text22": "Structure and safety",
+  "text23": "We do not approve changes to load-bearing walls, beams or columns. A licensed structural engineer must check those, and your building may need its own permission.",
+  "text24": "Drawings",
+  "text25": "You may use the drawings for the address in the agreement. Ask us before you use them for another property.",
+  "text26": "Refunds",
+  "text27": "Consultation fee",
+  "text28": "Cancel at least 24 hours before the meeting and we return the full fee.",
+  "text29": "Cancel later than that and you can move the meeting once at no cost, but the fee is not returned.",
+  "text30": "If we cancel, you choose between a new time and a full refund.",
+  "text31": "Design fee",
+  "text32": "If you stop a project, you pay for the stages that are finished and the one in progress. We return any amount paid for later stages.",
+  "text33": "How refunds are paid",
+  "text34": "We send refunds to the account you paid from. Tell us your transaction ID on WhatsApp.",
+  "text35": "Booking",
+  "text36": "Consultations run from Saturday to Thursday and last 90 minutes. We need 24 hours notice.",
+  "text37": "Changing the time",
+  "text38": "Message us on WhatsApp with your reference. We move the meeting if another time is free.",
+  "text39": "Site visits",
+  "text40": "Someone over 18 must be at the address to let us in. If the building needs a gate pass, please arrange it before we arrive.",
+  "text41": "If someone is late",
+  "text42": "We wait 20 minutes. After that we use the time that is left, or move the meeting once.",
+  "text43": "Have a floor plan? Send it over.",
+  "link9": {
+    "text": "Send your floor plan on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text44": "Consultation",
+  "text45": "Concept and mood board",
+  "text46": "3D visualisation",
+  "text47": "Material selection",
+  "text48": "Execution supervision",
+  "text49": "Handover",
+  "text50": "An interior design studio in Dhanmondi for homes, offices and shops.",
+  "text51": "Studio",
+  "link10": {
+    "text": "Team",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Where we work",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text52": "Work",
+  "link14": {
+    "text": "All projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Oak Kitchen",
+    "href": "/project?id=oak-kitchen",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Tejgaon Loft Office",
+    "href": "/project?id=tejgaon-loft",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Linen Room",
+    "href": "/project?id=linen-room",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text53": "Help",
+  "link18": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text54": "Contact",
+  "link24": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text55": "bKash",
+  "text56": "Nagad",
+  "text57": "Bank",
+  "text58": "Site visits in Dhaka",
+  "text59": "Shimul & Shal",
+  "link25": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Studio",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text60": "Planning a room makeover?"
+}

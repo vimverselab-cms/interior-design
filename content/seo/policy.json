@@ -1,0 +1,31 @@
+{
+  "title": "Policies — Shimul & Shal",
+  "description": "Privacy, terms, refunds and booking policy for interior design consultations and projects.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/29383010/pexels-photo-29383010.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Shimul & Shal",
+    "description": "Privacy, terms, refunds and booking policy for interior design consultations and projects.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Policies — Shimul & Shal",
+    "description": "Privacy, terms, refunds and booking policy for interior design consultations and projects."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F1EA\">"
+  ]
+}

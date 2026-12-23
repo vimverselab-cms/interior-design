@@ -1,0 +1,428 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Shimul & Shal",
+  "link2": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Studio",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "https://images.pexels.com/photos/29383010/pexels-photo-29383010.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1100&fit=crop",
+    "alt": "Living room with hand-finished plaster walls, two round chairs and long curtains in afternoon light",
+    "title": null,
+    "width": 1800,
+    "height": 1100,
+    "loading": "eager"
+  },
+  "link9": {
+    "text": "Plaster and Shade, Gulshan 2",
+    "href": "/project?id=plaster-and-shade",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Rooms for the way you already live",
+  "text3": "We are an interior design studio in Dhanmondi. We plan apartments, duplexes, offices and shops, and we stay on site until the last door closes properly.",
+  "link10": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "See projects",
+    "href": "#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Projects delivered",
+  "text5": "86",
+  "text6": "Square feet designed",
+  "text7": "1,42,000",
+  "text8": "Years working",
+  "text9": "9",
+  "text10": "Cities",
+  "text11": "4",
+  "text12": "Sample figures for this theme.",
+  "text13": "1",
+  "text14": "Projects",
+  "text15": "Ten sample rooms, from a 180 sq ft kitchen to a floor of forty desks.",
+  "text16": "Show more projects",
+  "text17": "Drag the line to see what changed",
+  "text18": "Sample pairs made from stock photos, so the two sides are not the same room.",
+  "text19": "2",
+  "text20": "Services",
+  "text21": "Hire us for the whole home or for one stubborn corner of it.",
+  "text22": "3",
+  "text23": "Process",
+  "text24": "A typical 1,500 sq ft apartment takes about 16 weeks. The bars show when each step happens.",
+  "text25": "Consultation",
+  "text26": "We measure, look at how the light moves and talk about money early.",
+  "text27": "Week 1",
+  "text28": "Concept and mood board",
+  "text29": "Two directions for the layout, with colours and real samples.",
+  "text30": "Weeks 2 to 3",
+  "text31": "3D visualisation",
+  "text32": "You see each main room before anyone lifts a hammer.",
+  "text33": "Weeks 4 to 5",
+  "text34": "Material selection",
+  "text35": "We walk the markets with you, or send samples to your door.",
+  "text36": "Weeks 5 to 6",
+  "text37": "Execution supervision",
+  "text38": "Regular site visits, photos after each one and a written snag list.",
+  "text39": "Weeks 7 to 15",
+  "text40": "Handover",
+  "text41": "We walk through every room together and leave a care guide.",
+  "text42": "Week 16",
+  "text43": "4",
+  "text44": "Packages",
+  "text45": "Our design fee depends on the area. Building work, furniture and VAT are separate.",
+  "text46": "Your area in sq ft",
+  "text47": "Sample prices. We write the final fee in your agreement after the consultation.",
+  "text48": "5",
+  "text49": "Studio",
+  "text50": "Eleven people in one long room, with a sample library that has taken over the balcony.",
+  "image2": {
+    "src": "https://images.pexels.com/photos/38178738/pexels-photo-38178738.jpeg?auto=compress&cs=tinysrgb&w=640&h=800&fit=crop",
+    "alt": "Portrait of Tasnia Haque",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "lazy"
+  },
+  "text51": "Tasnia Haque",
+  "text52": "Founder and lead designer",
+  "image3": {
+    "src": "https://images.pexels.com/photos/33261955/pexels-photo-33261955.jpeg?auto=compress&cs=tinysrgb&w=640&h=800&fit=crop",
+    "alt": "Portrait of Arif Mahmud",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "lazy"
+  },
+  "text53": "Arif Mahmud",
+  "text54": "Site and construction",
+  "image4": {
+    "src": "https://images.pexels.com/photos/7580944/pexels-photo-7580944.jpeg?auto=compress&cs=tinysrgb&w=640&h=800&fit=crop",
+    "alt": "Portrait of Rehana Kabir",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "lazy"
+  },
+  "text55": "Rehana Kabir",
+  "text56": "Materials and sourcing",
+  "text57": "In print",
+  "text58": "The Weekend Home Page",
+  "text59": "“A studio that measures the light first”",
+  "text60": "Desh Bari Quarterly",
+  "text61": "“Six small kitchens that work”",
+  "text62": "Delta Interiors Annual",
+  "text63": "“The office that can be packed away”",
+  "text64": "Sample mentions. Replace them with your own press.",
+  "text65": "What clients say",
+  "text66": "They asked what time we eat dinner before they asked about colours. The table is now where the light is.",
+  "text67": "Nusrat, Gulshan 2",
+  "text68": "Plaster and Shade",
+  "text69": "Our carpenter had the drawings on his phone the whole time. Nobody had to guess a measurement.",
+  "text70": "Imran and Sadia, Bashundhara",
+  "text71": "Oak Kitchen",
+  "text72": "Forty desks went in without one hole in the floor. Our landlord came to look and had nothing to complain about.",
+  "text73": "Tahmid, Tejgaon",
+  "text74": "Tejgaon Loft Office",
+  "text75": "I wanted a new wardrobe. They talked me into keeping my grandfather's. I am glad they did.",
+  "text76": "Farzana, Uttara",
+  "text77": "Walnut Headboard",
+  "text78": "The tiles came two weeks late. They told us the same day and changed the order of work.",
+  "text79": "Rakib, Banani",
+  "text80": "Travertine Kitchen",
+  "text81": "Before you book",
+  "text82": "Not here?",
+  "link12": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text83": "What happens in the consultation?",
+  "text84": "We spend 90 minutes on your plan, your habits and your budget. You leave with a rough layout and an honest idea of the cost, whether or not you hire us.",
+  "text85": "Does the design fee include furniture and building work?",
+  "text86": "No. The fee covers design, drawings and the site visits in your package. We list the building and furniture costs separately, so you can compare quotes.",
+  "text87": "Can you work with my own contractor?",
+  "text88": "Yes. We give your contractor the drawings and answer questions on site. With Essential, you manage the contractor yourself.",
+  "text89": "I live abroad. Can we still do this?",
+  "text90": "Yes. We meet by video call, someone you trust opens the door, and we send photos after each site visit.",
+  "text91": "What if my flat is not handed over yet?",
+  "text92": "That is a good time to start. We can plan sockets, walls and plumbing before the developer finishes, if the developer agrees.",
+  "image5": {
+    "src": "https://images.pexels.com/photos/4968698/pexels-photo-4968698.jpeg?auto=compress&cs=tinysrgb&w=900&h=1000&fit=crop",
+    "alt": "Stone, timber, fabric and paint samples on a marble table",
+    "title": null,
+    "width": 900,
+    "height": 1000,
+    "loading": "lazy"
+  },
+  "text93": "Where we work",
+  "text94": "Site visits cover all of Dhaka city. For other cities we group visits, so the first one can take a week or two to arrange.",
+  "text95": "Dhaka",
+  "text96": "Dhanmondi, Gulshan, Banani, Baridhara, Bashundhara, Uttara, Mirpur, Mohammadpur, Tejgaon",
+  "text97": "Chattogram",
+  "text98": "Khulshi, Agrabad, Nasirabad",
+  "text99": "Sylhet and Cumilla",
+  "text100": "Full design projects over 1,500 sq ft",
+  "text101": "Elsewhere",
+  "text102": "By video call",
+  "link13": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Call",
+    "href": "tel:",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text103": "Have a floor plan? Send it over.",
+  "link15": {
+    "text": "Send your floor plan on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text104": "Consultation",
+  "text105": "Concept and mood board",
+  "text106": "3D visualisation",
+  "text107": "Material selection",
+  "text108": "Execution supervision",
+  "text109": "Handover",
+  "text110": "An interior design studio in Dhanmondi for homes, offices and shops.",
+  "text111": "Studio",
+  "link16": {
+    "text": "Team",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Where we work",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text112": "Work",
+  "link20": {
+    "text": "All projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Oak Kitchen",
+    "href": "/project?id=oak-kitchen",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Tejgaon Loft Office",
+    "href": "/project?id=tejgaon-loft",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Linen Room",
+    "href": "/project?id=linen-room",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text113": "Help",
+  "link24": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text114": "Contact",
+  "link30": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text115": "bKash",
+  "text116": "Nagad",
+  "text117": "Bank",
+  "text118": "Site visits in Dhaka",
+  "text119": "Shimul & Shal",
+  "link31": {
+    "text": "Projects",
+    "href": "/#projects",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Packages",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Studio",
+    "href": "/#studio",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Contact",
+    "href": "/#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Book a consultation",
+    "href": "/consult",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text120": "Planning a room makeover?"
+}
